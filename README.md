@@ -1,5 +1,7 @@
 # Crazy Eights · Moonlit Grove
 
+**[▶ Play Crazy Eights in your browser](https://mingzhu2026.github.io/game-crazy8/)** · No account or installation required.
+
 Open index.html with a modern desktop or mobile browser. All code, graphics, and fonts are local. No build or internet connection is needed. For a stable storage origin or browsers that restrict opening local files, run the following in this directory and visit http://127.0.0.1:8348/.
 
     python3 -m http.server 8348 --bind 127.0.0.1
