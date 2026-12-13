@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 142">
+<defs><pattern id="tile" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 0L20 20M0 20L20 0" stroke="#355288"/><path d="M10 4L12 10L10 16L8 10" fill="#5879a3"/></pattern></defs>
+<rect width="100" height="142" rx="8" fill="#fff1c5"/>
+<rect x="4" y="4" width="92" height="134" rx="6" fill="#1c3567"/>
+<rect x="8" y="8" width="84" height="126" rx="4" fill="url(#tile)" stroke="#d9b765"/>
+<path fill="#182856" stroke="#efbf5c" stroke-width="2" d="M50 25L84 71L50 117L16 71Z"/>
+<path fill="#ffdc81" d="M50 40L55 60L68 53L60 66L74 71L60 76L68 89L55 82L50 102L45 82L32 89L40 76L26 71L40 66L32 53L45 60Z"/>
+<path fill="#29417b" d="M50 57L58 71L50 85L42 71Z"/>
+<path fill="#efbf5c" d="M9 9H30L9 30M91 9H70L91 30M9 133H30L9 112M91 133H70L91 112"/>
+</svg>

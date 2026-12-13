@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+<radialGradient id="bg" cy=".7" r=".85"><stop stop-color="#ffb7ab"/><stop offset="1" stop-color="#8a56b6"/></radialGradient>
+<linearGradient id="fur" x2=".1" y2="1"><stop stop-color="#c7b3ff"/><stop offset=".5" stop-color="#8066c7"/><stop offset="1" stop-color="#493971"/></linearGradient>
+<clipPath id="clip"><circle cx="100" cy="100" r="97"/></clipPath>
+<g id="eye">
+<path d="M101 118Q103 68 64 68Q24 68 25 107Q32 157 101 162" fill="#ffe1b5"/>
+<circle cx="65" cy="104" r="31" fill="#fff7df"/>
+<circle cx="68" cy="106" r="19" fill="#ffad36"/><circle cx="69" cy="104" r="15" fill="#251e39"/>
+<circle cx="74" cy="99" r="5" fill="white"/><circle cx="64" cy="110" r="2.7" fill="#fdf7d5"/>
+<path d="M54 98L44 88L59 93" fill="#251e39"/>
+<ellipse cx="51" cy="129" rx="11" ry="5" fill="#ed988c"/>
+<circle cx="65" cy="104" r="34" stroke="#372950" stroke-width="5" fill="none"/>
+<path d="M40 86Q50 67 76 73" fill="none" stroke="#ffd781" stroke-width="3.4" stroke-linecap="round"/>
+</g></defs>
+<circle cx="100" cy="100" r="97" fill="url(#bg)"/>
+<g clip-path="url(#clip)"><path fill="#594688" d="M18 204Q34 125 100 141Q166 125 182 204"/>
+<path d="M52 157L100 215L148 157" fill="#e2c7ff"/>
+<path d="M48 150L81 189L100 170L119 189L152 150" fill="#9b7de1"/>
+<circle cx="100" cy="172" r="11" fill="#ffcf6a"/><circle cx="100" cy="172" r="7" fill="#1ab9ab"/></g>
+<g transform="rotate(7 100 100)">
+<path fill="url(#fur)" d="M35 70Q18 41 24 19L46 42L43 27L67 49Q100 34 133 49L157 27L154 42L176 19Q182 41 165 70Q207 158 100 166Q-7 158 35 70"/>
+<path fill="#574582" d="M31 38L73 68L37 64M169 38L127 68L163 64"/>
+<path fill="#ffe4a4" d="M100 46L104 58L114 61L104 65L100 78L96 65L86 61L96 58Z"/>
+<path fill="#bf9ffc" d="M71 50L87 57L86 66ZM129 50L113 57L114 66Z"/>
+<use href="#eye"/><use href="#eye" transform="translate(200) scale(-1 1)"/>
+<path fill="#e47421" d="M88 123Q100 111 112 123L100 143Z"/>
+<path fill="#ffbf38" d="M88 123Q100 111 112 123L100 130Z"/>
+<path d="M74 142L86 151L90 144M126 142L114 151L110 144" fill="#dfac87"/>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+<radialGradient id="bg" cx=".6" cy=".8" r=".9"><stop stop-color="#ffdd85"/><stop offset="1" stop-color="#bf4730"/></radialGradient>
+<linearGradient id="fur" x2=".2" y2="1"><stop stop-color="#ffbd56"/><stop offset=".45" stop-color="#f38227"/><stop offset="1" stop-color="#c44818"/></linearGradient>
+<g id="ear"><path d="M39 93Q13 63 29 15Q32 6 43 12Q71 26 88 58" fill="url(#fur)"/><path d="M38 74Q28 54 34 23Q50 27 72 58" fill="#5d2b30"/><path d="M39 31L43 52L55 45L65 60L42 78" fill="#dc7754"/><path d="M25 48Q23 18 30 12Q37 4 56 21L36 17Z" fill="#3c2635"/></g>
+<g id="eye"><path d="M52 100Q65 90 81 99L73 122L50 115" fill="#d8561b"/><path d="M58 94Q62 81 78 91Q64 89 58 94" fill="#632932"/><ellipse cx="70" cy="107" rx="7.5" ry="10.5" fill="#311c27"/><circle cx="72" cy="103" r="2.8" fill="white"/><path d="M46 124l4-6m2 7 4-6" stroke="#ed8068" stroke-width="3" stroke-linecap="round"/></g>
+<clipPath id="clip"><circle cx="100" cy="100" r="97"/></clipPath>
+</defs>
+<circle cx="100" cy="100" r="97" fill="url(#bg)"/>
+<g clip-path="url(#clip)"><path fill="#b44226" d="M30 211Q34 165 72 149H128Q166 165 170 211Z"/><path fill="#ffdc9a" d="M70 163H130L100 204Z"/>
+<path fill="#095e6c" d="M54 144L145 140Q166 162 139 176Q101 197 59 172Q40 166 54 144"/>
+<path fill="#22b7a9" d="M48 148Q94 184 146 143L150 159Q98 190 48 161"/>
+<path fill="#ffc253" d="M121 177l7-11 8 9-7 12Z"/></g>
+<g transform="rotate(-7 100 95)">
+<use href="#ear"/><use href="#ear" transform="translate(200) scale(-1 1)"/>
+<path fill="url(#fur)" d="M101 163Q64 165 23 137L34 136L14 118L28 119L17 102L30 104Q35 63 88 51L79 40L102 46L97 32Q114 34 122 52Q164 61 170 104L183 102L172 119L186 118L166 136L177 137Q137 165 101 163"/>
+<path fill="#ffe3ae" d="M100 166Q63 157 25 137L35 135L16 118L32 121L22 108Q59 103 100 131Q142 103 178 108L168 121L184 118L165 135L175 137Q134 160 100 166"/>
+<path fill="#fffae4" d="M100 158Q51 146 27 115Q74 112 100 133Q127 112 173 115Q149 146 100 158"/>
+<use href="#eye"/><use href="#eye" transform="translate(200) scale(-1 1)"/>
+<path d="M100 134v5Q92 147 84 137M100 139Q108 147 116 137" stroke="#482230" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path fill="#2e1c29" d="M88 126Q100 119 112 126Q115 132 100 137Q85 132 88 126"/>
+<path d="M95 127h7" stroke="#85636b" stroke-width="2.5" stroke-linecap="round"/>
+<path fill="#ffc15d" d="M77 63l26 9-15-16 32 8-9-12 23 14Q116 71 97 82Z"/>
+</g></svg>
