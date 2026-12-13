@@ -1,5 +1,7 @@
 # Crazy Eights · Moonlit Grove
 
+v1.0.0 · Card Game Factory v0.3.0 · RUN-0003
+
 **[▶ Play Crazy Eights in your browser](https://mingzhu2026.github.io/game-crazy8/)** · No account or installation required.
 
 Open index.html with a modern desktop or mobile browser. All code, graphics, and fonts are local. No build or internet connection is needed. For a stable storage origin or browsers that restrict opening local files, run the following in this directory and visit http://127.0.0.1:8348/.

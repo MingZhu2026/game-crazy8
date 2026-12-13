@@ -1,0 +1,27 @@
+{
+  "run_id": "RUN-0003",
+  "factory_release": "v0.3.0",
+  "factory": {
+    "repository": "MingZhu2026/card-game-factory",
+    "version": "0.3.0-dev",
+    "commit": "e16bf8de50abfa9554ef3cad1d5b1504c31c6186"
+  },
+  "specification": {
+    "version": "L2 draft 1",
+    "sha256": "86adf2e3dbf5ded96eca9ac6c099b202cd9c21733045a3c69cfd5d40c827990c",
+    "commit": "e16bf8de50abfa9554ef3cad1d5b1504c31c6186"
+  },
+  "release_specification": {
+    "version": "L2 draft 1",
+    "sha256": "86adf2e3dbf5ded96eca9ac6c099b202cd9c21733045a3c69cfd5d40c827990c",
+    "commit": "e16bf8de50abfa9554ef3cad1d5b1504c31c6186"
+  },
+  "product": {
+    "repository": "MingZhu2026/game-crazy8",
+    "version": "1.0.0"
+  },
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "runtime_dependencies": [],
+  "assets": "Local assets pinned by product commit"
+}
